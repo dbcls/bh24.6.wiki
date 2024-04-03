@@ -9,6 +9,7 @@
 * 主催：[ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/) (DBCLS)
 * 開催期間：2024年6月24日(月)〜6月28日(金)
 * 開催場所：[水上高原ホテル200](https://www.minakamikogen200.jp/)（群馬県利根郡みなかみ町藤原6152-1）
+  * [アクセス](https://www.minakamikogen200.jp/access/)
 
 ## 開催趣旨
 
