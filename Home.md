@@ -1,6 +1,6 @@
 # 国内版バイオハッカソン BH24.6
 
-![bh23 9-logo](https://github.com/dbcls/bh23.9/assets/14998/edd0b882-2db7-4237-8744-078eff584a1c)
+![bh24 6-logo](https://github.com/dbcls/bh24.6/assets/14998/1e6fb7e6-99b2-4706-91e5-3eda5d189f29)
 
 ## 開催概要
 
