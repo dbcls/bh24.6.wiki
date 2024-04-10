@@ -111,7 +111,7 @@
 
 ### Slackのご案内
 
-Togothon の Slack の #bh24-6 チャンネルで参加者間の情報共有を行っています（予定）。ぜひご登録ください。
+Togothon の Slack の #bh24-6 チャンネルで参加者間の情報共有を行っています。ぜひご登録ください。
 
 * https://join.slack.com/t/togothon/shared_invite/zt-1pkd0g1zr-YBPuArf8pLwNLhRvvcBl0A (2023/3/22更新、無期限）
 
