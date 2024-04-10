@@ -7,8 +7,8 @@
 2024年6月24日から28日にかけて、水上高原（群馬県）にて国内のライフサイエンスデータベースの構築者と利用者向けの技術勉強会として、第15回 国内版バイオハッカソン BH24.6 を開催いたします。
 
 * 主催：[ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/) (DBCLS)
-* 開催期間：2024年6月24日(月)〜6月28日(金)
-* 開催場所：[水上高原ホテル200](https://www.minakamikogen200.jp/)（群馬県利根郡みなかみ町藤原6152-1）
+* 日時：2024年6月24日(月)〜6月28日(金)
+* 会場：[水上高原ホテル200](https://www.minakamikogen200.jp/)（群馬県利根郡みなかみ町藤原6152-1）
   * [アクセス](https://www.minakamikogen200.jp/access/)
   * 上毛高原駅ーホテル間はホテルの送迎バスが利用できます（所要時間1時間）。
     * 利用予定の方は希望便を[シート](https://docs.google.com/spreadsheets/d/1ZFTNHSNF_KHmvDxjpEBAsJLfwkEKdr8AF29Xx_Zvpgc/edit?usp=sharing)にご記入下さい
