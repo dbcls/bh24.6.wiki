@@ -11,7 +11,7 @@
 * 会場：[水上高原ホテル200](https://www.minakamikogen200.jp/)（群馬県利根郡みなかみ町藤原6152-1）
   * [アクセス](https://www.minakamikogen200.jp/access/)
   * 上毛高原駅ーホテル間はホテルの送迎バスが利用できます（所要時間1時間）。
-    * 利用予定の方は希望便を[シート](https://docs.google.com/spreadsheets/d/1ZFTNHSNF_KHmvDxjpEBAsJLfwkEKdr8AF29Xx_Zvpgc/edit?usp=sharing)にご記入下さい
+    * 利用予定の方は希望便を[シート](https://bit.ly/bh24-6-bus)にご記入下さい
       * 往路：上毛高原駅 → ホテル  9:30, 11:50, 14:55
       * 復路：ホテル → 上毛高原駅 10:35, 13:45, 16:15
 
